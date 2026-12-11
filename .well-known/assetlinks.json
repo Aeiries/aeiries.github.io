@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.aeiries.twa",
+        "sha256_cert_fingerprints": ["2C:84:BF:FA:EF:E8:F3:6C:3E:4F:A5:4D:66:9B:7A:F6:0E:1C:B4:92:3C:83:FC:7F:D3:4F:2A:2D:9C:24:CC:5B"]
+      }
+    }]
